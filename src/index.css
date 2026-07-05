@@ -1,0 +1,19 @@
+.card{
+    height: auto;
+    width: 200px;
+    border: 2px solid rgb(20, 28, 133);
+    /* display: flex;
+    flex-wrap: wrap; */
+    background-color: rgb(90, 255, 230);
+}
+.card img{
+    height :100px;
+    width: 180px;
+    padding: 10px;
+}
+.card-details{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
